@@ -1,0 +1,36 @@
+body {
+    background-color: orange;
+    font-family: 'Times New Roman';
+}
+
+.nav-bar {
+    background-color: red;
+    padding: 10px;
+    text-align: center;
+}
+
+.nav-bar a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+.my-form {
+    background-color: white;
+    width: 350px;
+    margin: auto;
+    padding: 60px;
+    border: 5px solid black;
+}
+
+button {
+    background-color: brown;
+    color: white;
+    width: 100%;
+    padding: 10px;
+}
+
+button:hover {
+    background-color: green;
+}
